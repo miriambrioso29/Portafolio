@@ -71,6 +71,13 @@ const linksList = [
     icon: 'favorite',
     link: 'https://awesome.quasar.dev',
   },
+
+  {
+    title: 'Portafolio de Miriam',
+    caption: 'Mi presentación profesional',
+    icon: 'person',
+    link: '/perfil',
+  },
 ]
 
 const leftDrawerOpen = ref(false)
